@@ -1,0 +1,34 @@
+﻿Merchant Performance Analysis for BNPL Optimization
+ A Full-Stack SQL & BI Case Study
+This project explores merchant and customer behavior to inform Buy Now, Pay Later (BNPL) strategies using the Brazilian E-Commerce dataset.
+🔍 Objectives & Insights:
+* Identified top merchants by revenue and repeat purchase rate using joins and aggregations.
+
+* Analyzed monthly revenue trends to pinpoint peak sales periods.
+
+* Classified payment types, simulating a BNPL flag to assess adoption and impact.
+
+* Profiled top-spending customers and compared BNPL vs Non-BNPL buyer loyalty.
+
+🧠 SQL Use Cases Include:
+   * CTEs for repeat customer segmentation
+
+   * Window functions and aggregation for revenue trends
+
+   * CASE statements for BNPL simulation
+
+   * Performance metrics like average order value and repeat purchase rate
+
+📊 Tools Used:
+      * SQL (MySQL)
+
+      * Tableau (for interactive dashboards)
+
+      * Power BI (in progress)
+
+📌 Key Findings:
+         * BNPL users spend more per order (~$164 vs $151).
+
+         * Loyalty is consistent across payment types (~8.85%).
+
+         * Top 10 customers drove >$80K in revenue, suggesting value in targeted retention efforts.
